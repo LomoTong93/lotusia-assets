@@ -1614,3 +1614,49 @@ a, button, input, select, textarea {
         font-size: 11px;
     }
 }
+
+/* ===================================
+   Webflow Compatibility Styles
+   =================================== */
+
+/* 确保 Webflow Collection List 不影响布局 */
+.w-dyn-list {
+    display: block !important;
+    width: 100% !important;
+    clear: both !important;
+}
+
+.w-dyn-items {
+    display: block !important;
+    width: 100% !important;
+}
+
+.w-dyn-item {
+    display: block !important;
+    width: 100% !important;
+}
+
+/* 隐藏 CMS 数据容器 */
+.site-settings-data {
+    display: none !important;
+}
+
+/* Webflow 环境下的顶部栏调整 */
+.top-bar {
+    position: relative !important; /* Webflow 中使用 relative 而不是 fixed */
+}
+
+/* 确保顶部栏文本颜色正确 */
+.top-bar-text {
+    color: var(--gray-600) !important;
+}
+
+/* 确保社交图标 SVG 正确显示 */
+.social-icon svg {
+    fill: currentColor !important;
+}
+
+.top-bar-link svg {
+    stroke: currentColor !important;
+    fill: none !important;
+}
